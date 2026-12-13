@@ -312,6 +312,14 @@
     "url": "https://calclytools.com"
   },
   {
+    "category": "Calculator Tools",
+    "description": "Free adult BMI calculator that shows your BMI, WHO category, where it sits on the scale and a healthy weight range. No sign-up.",
+    "featured": false,
+    "name": "BMI Calc Now",
+    "pricing": "Free",
+    "url": "https://www.bmicalcnow.com/en/"
+  },
+  {
     "category": "Education Tools",
     "description": "Free exact radical simplifier for square and cube roots, showing step-by-step working and factor trees.",
     "featured": false,
